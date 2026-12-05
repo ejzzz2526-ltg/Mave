@@ -1,0 +1,29 @@
+# Secrets and auth caches
+.env
+.spotify_cache
+.spotify_cache*
+
+# Runtime user data / local state
+conversations.jsonl
+memory.json
+schedule.json
+dev_memory.json
+dev_conversations.json
+debug_memory.json
+mave_files/
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+
+# Python virtual environments and bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
